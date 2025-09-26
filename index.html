@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- outer table/card -->
+  <table class="wrap-table" role="presentation" aria-label="product card">
+    <tr>
+      <td class="card-td">
+
+        <!-- MEDIA: nested table for badge + image -->
+        <table cellspaching="0" cellpadding="0" width="100%" height="20%" class="media-table" role="presentation">
+          <tr>
+            <!-- use a two-column nested table row so badge appears left and device centered -->
+            <td  style="width:120px; vertical-align:top;">
+              <!-- badge placed in its own cell to mimic absolute placement -->
+              <span class="badge">Save: 400৳</span>
+            </td>
+
+            <td class="media-cell" style="vertical-align:middle;" colspan="2">
+              <img  src="./Screenshot_1.png" alt="lenovo Legion Go" class="product-image">
+            </td>
+          </tr>
+        </table>
+
+        <!-- CONTENT: nested table for title, specs, price -->
+        <table class="content-table" role="presentation">
+          <tr>
+            <td class="content-td">
+              <h3 class="title">Teclast P50 2025 11" Table</h3>
+
+              <ul class="specs" aria-hidden="false">
+                <li>Display: 10.92-inch IPS, 1280*800p</li>
+                <li>CPU: Unisoc T606 8-Core,GPU: Arm Mail-G57</li>
+                <li>RAM: 8GB, Storage: 128GB</li>
+                <li>Battery: 7000mAh, Type-C Charging, Android 15</li>
+              </ul>
+
+              <div class="price-row" role="contentinfo" aria-label="price information">
+                <div>
+                  <div class="price">16,300৳</div>
+                  <div class="old-price">(16,700৳)</div>
+
+
+
+            </td>
+          </tr>
+
+
+           <!---Buttons-->
+        <tr>
+          <td style=" text-align: center; padding:10px">
+            <button style="padding: 7px 15px; margin-right: 10px; background-color: #007bff; color:white; border: none; border-radius: 5px; cursor: pointer;">Buy Now</button>
+            
+          </td>
+        </tr>
+        <tr>
+          <td style="text-align: center; padding:10px">
+            <button style="padding: 7px 15px;  margin-right: 10px; background-color: #ffffff; color:rgb(131, 127, 127); border: none; border-radius: 5px; cursor: pointer; ">Add to Compare</button>
+          </td>
+          
+            
+            
+          </td>
+        </tr>
+        </table>
+
+
+        
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>

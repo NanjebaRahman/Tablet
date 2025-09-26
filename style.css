@@ -1,0 +1,133 @@
+:root{
+      --card-bg: #ffffff;
+      --panel: #ffffff;
+      --muted: #8f98a1;
+      --accent: #e63946;
+      --badge-bg: #6307af;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    body{
+      margin:0;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:30px;
+      background: linear-gradient(180deg,#dfdfdf 0%, #dfdfdf 60%);
+    }
+
+    /* wrapper table (outer) */
+    .wrap-table{
+      border-collapse:collapse;
+      width:360px; /* card width */
+    }
+    .card-td{
+      background:var(--card-bg);
+      border-radius:12px;
+      box-shadow:0 10px 22px rgba(10,12,16,0.06);
+      border:1px solid rgba(0,0,0,0.04);
+      padding:0;
+      overflow:hidden;
+    }
+
+    /* media section uses nested table */
+    .media-table{
+      width:100%;
+      border-collapse:collapse;
+      background:var(--panel);
+    }
+    .media-cell{
+      padding:18px;
+      position:relative;
+    }
+
+    /* badge inside the media-cell (absolutely positioned relative to td) */
+    .badge{
+      display:inline-block;
+      background:var(--badge-bg);
+      color:#ffffff;
+      padding:6px 12px;
+      border-top-right-radius: 30px;
+      border-bottom-right-radius: 30px;
+      font-weight:700;
+      font-size:13px;
+      box-shadow:0 6px 16px rgba(0,0,0,0.12);
+      position:relative; /* we'll shift by margin */
+      margin-right:auto;
+      box-sizing: border-box;
+    }
+
+    /* we will mimic absolute look by floating the badge left using another inner table cell */
+    .device-wrap{
+      text-align:center;
+      padding-top:8px;
+      padding-bottom:8px;
+    }
+
+    /* stylized device box (replace with <img> if needed) */
+    .device img{
+      width:100%;
+      height:auto; 
+      display:block; 
+      border-radius:10px;
+    }
+
+    /* content section also a nested table */
+    .content-table{
+      width:100%;
+      border-collapse:collapse;
+      padding:0 16px;
+    }
+    .content-td{
+      padding:14px 18px 20px;
+    }
+
+    .title{
+      font-size:16px;
+      font-weight:800;
+      margin:0 0 8px 0;
+      color:#111217;
+    }
+
+    .specs{
+      color:var(--muted);
+      font-size:13px;
+      margin:0 0 12px 0;
+    }
+    .specs li{
+      margin:6px 0;
+      list-style:none;
+      padding-left:12px;
+      position:relative;
+    }
+    .specs li:before{
+      content:"•";
+      position:absolute;
+      left:0;
+      color:#c1c6cc;
+    }
+
+    .price-row{
+      display:flex;
+      align-items:baseline;
+      justify-content:center;
+      gap:8px;
+      margin-top:6px;
+    }
+    .price{
+      color:var(--accent);
+      font-weight:900;
+      font-size:20px;
+    }
+    .old-price{
+      color:var(--muted);
+      text-decoration:line-through;
+      font-size:14px;
+    }
+    
+
+    /* responsive small tweak */
+    @media (max-width:380px){
+      .wrap-table{ width:320px; }
+      .device{ width:80%; }
+    }
